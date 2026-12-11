@@ -21,7 +21,6 @@ Added a Router for Inter VLAN communication.
 | PC6, PC7 | 192.168.30.x | 255.255.255.0 | 192.168.30.1    |
 
 
-
 ## Configuration
 Continuation from previous lab
 
@@ -64,7 +63,12 @@ end
 
 End host from one VLANs are able to communicate with other VLANs 
 
-When PC1 pings PC4, the packet goes PC1 → switch → up the trunk to R1 → routed → back down the same trunk → switch → PC4.
+Green packet mean ARP protocol
+
+Black packer mean ICMP protocol
+
+![Demo GIF](gifs/ping_roat_pc.gif)
+
 
 ![alt text](screenshots/ping.png)
 

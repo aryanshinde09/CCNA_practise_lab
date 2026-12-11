@@ -46,16 +46,19 @@ interface range fa0/5-6
 
 Before VLANS, any pc in the network was able to send broadcast address to all interfaces connected to switch:
 
-Ping : PC1 -> PC2
+Ping : PC1 -> PC2 
 
-![alt text](screenshots/broadcast_domain.png)
+Green packets are ARP protocol
+
+![Demo GIF](gifs/pc2_ping_no_vlan.gif)
 
 
 After VLANs, each Departments are isolated and have its own broadcast domain:
 
 Ping : PC1 -> PC2
+Green packets are ARP protocol
 
-![alt text](screenshots/Vlan_domain.png)
+![Demo GIF](gifs/pc2_ping_vlan.gif)
 
 ## What i learned
 
