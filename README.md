@@ -1,2 +1,2 @@
 # CCNA_practise_lab
-A Repo where i showcase my skills in CCNA.
+Self-study networking laboratories linked with the CCNA syllabus
