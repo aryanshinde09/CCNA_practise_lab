@@ -62,6 +62,16 @@ Ping: PC1 -> PC2
 ![Demo GIF](gifs/stp_switchover.gif)
 
 
+## Root bridge election
+
+Bridge ID = priority + VLAN ID (the extended system ID) + MAC address. The lowest value wins.
+
+SW1: 4096 + 1 = 4097
+SW2: 28672 + 1 = 28673
+SW3: 32768 + 1 = 32769
+
+When SW2 and SW3 receive SW1's BPDU, they see a lower root ID than their own. They stop claiming to be root and start relaying SW1's BPDUs instead. If all switches has default vlaue it would be tie on 32769, then only the one with lowest MAC address would win.
+
 ## What i learned
 
 - Spanning Tree Protocol (STP) automatically prevents switching loops and broadcast storms on a network by finding redundant paths and blocking extra links while keeping them on standby for failover.
