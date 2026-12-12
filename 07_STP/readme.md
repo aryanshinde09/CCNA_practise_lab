@@ -15,7 +15,7 @@ Note: In cisco packet tracer Switches already comes configured with STP.
 
 ## Configurations
 
-For SW1 (root bridge)
+### For SW1 (root bridge)
 
 ```
 enable
@@ -24,16 +24,18 @@ configure terminal
 spanning-tree mode pvst
 spanning-tree vlan 1 priority 4096
 ```
+![alt text](screenshots/SW1_STP.png)
 
-For SW2
+### For SW2
 
 ```
 spanning-tree vlan 1 priority 28672
 ```
+![alt text](screenshots/SW2_STP.png)
 
+### For SW3 left it as default
 
-For SW3 left it as default
-
+![alt text](screenshots/SW3_STP.png)
 
 ## Results
 
